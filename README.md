@@ -159,6 +159,6 @@ Python, Exa, VirusTotal, Google Safe Browsing, Streamlit.
 
 I'm Phoenixx. I write about security and cybercrime and I'm learning to build the tools I talk about.
 
-Find me on X: @Phoenix_XYZ
+Find me on X: @Phoenixx_xyz
 
 Not affiliated with Exa, VirusTotal or Google.

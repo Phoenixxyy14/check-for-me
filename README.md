@@ -2,7 +2,7 @@
 
 Is this domain still malicious? Paste a link or a domain and this tool tells you what the public record says about it. It gives you a verdict, the reasons, and the sources behind it.
 
-The part I care about: **it never visits the link.** It only reads records that already exist.
+**it actually never visits the link.** It only reads records that already exist.
 
 <img width="1464" height="723" alt="sus" src="https://github.com/user-attachments/assets/9b0e2031-6411-490d-8244-f142524d4305" />
 

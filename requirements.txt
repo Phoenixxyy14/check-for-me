@@ -1,0 +1,6 @@
+streamlit
+exa-py 
+requests
+python-whois
+tldextract
+python-dotenv

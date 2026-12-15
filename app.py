@@ -69,26 +69,26 @@ def sb_text(sb):
     return "Listed" if sb else "Not listed"
 
 @st.cache_data(ttl=3600, show_spinner=False)
-
 def cached_check(text):
+    return run_check(text)
 
-return run_check(text)
 
 if "uses" not in st.session_state:
-
-st.session_state.uses = 0
+    st.session_state.uses = 0
 
 if go and user_input.strip():
+    if st.session_state.uses >= 5:
+        st.markdown(
+            '<div class="reason">That is 5 checks for this session. Come back later.</div>',
+            unsafe_allow_html=True,
+        )
+        st.stop()
+    st.session_state.uses += 1
     with st.spinner("Reading public records..."):
-       if st.session_state.uses >= 5:
+        res = cached_check(user_input)
 
-st.markdown('<div class="reason">That is 5 checks for this session. Come back later.</div>', unsafe_allow_html=True)
+    host, domain = res["host"], res["domain"]
 
-st.stop()
-
-st.session_state.uses += 1
-
-res = cached_check(user_input)
 
     host, domain = res["host"], res["domain"]
     headline = res["verdict"].split(" - ")[0].capitalize()
